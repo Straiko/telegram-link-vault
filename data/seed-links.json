@@ -1,5 +1,240 @@
 [
   {
+    "id": 17,
+    "url": "https://github.com/LewisOrton/tailremote",
+    "title": "Забираем бесплатную замену AnyDesk и TeamViewer размером меньше 1 МБ — релизнулась тулза TailRemote,",
+    "snippet": "Забираем бесплатную замену AnyDesk и TeamViewer размером меньше 1 МБ — релизнулась тулза TailRemote, с помощью которой можно управлять компом прямо из браузера.\n\n•&nbsp;Да, бесплатно и полный опен-сорс.\n•&nbsp;Можно передавать изображение с экрана до 120 FPS с аппаратным кодированием HEVC/H.264.\n•&nbsp;Обмениваться файлами и синхронизировать буфер обмена.\n•&nbsp;Создавать виртуальные мониторы, даже если на вашем компе нет физического дисплея.\n•&nbsp;Можно также разблокировать комп удаленно и подтверждать системные запросы UAC в Windows.\n•&nbsp;Получится даже управлять ПК с телефона или планшета. Лежите на диване и работаете по тапу.\n\nСамое крутое: хост занимает 0,5 МБ. Подключение реализуется через Tailscale и локальную сеть. \n\n😶😶😶😶😶😶😶😶😶\n\nЮзаем имбу для удаленного управления компом — тут.\n\n👍 Бэкдор",
+    "category": "dev-tools",
+    "tags": [
+      "code",
+      "open-source",
+      "development"
+    ],
+    "original_date": "2026-12-15T21:22:28+00:00",
+    "created_at": "2026-12-15T23:34:30.271Z"
+  },
+  {
+    "id": 16,
+    "url": "https://huggingface.co/collections/Sandflow/dust",
+    "title": "Генерим любые 3D-модели на своем компе за секунду и на уровне Claude Opus 5.5 — релизнулось целое се",
+    "snippet": "Генерим любые 3D-модели на своем компе за секунду и на уровне Claude Opus 5.5 — релизнулось целое семейство локальных нейронок Dust. Это мастхев для 3D-дизайнеров и моушенов.\n\n•&nbsp;Всего три модели на базе Qwen 3.5: на 2, 4 и 9 млрд параметров.\n•&nbsp;Старшая с первой попытки генерит трехмерные объекты на уровне Claude Opus 5.5, достигая 98% результата на тематических бенчах.\n•&nbsp;Среди моделей с открытыми весами семейство вообще занимает уверенный топ-1 на всех профильных тестах.\n•&nbsp;Модели превращают ваши текст, фото и чертежи в редактируемый Python-код, а также точно задают размеры и материалы деталей.\n•&nbsp;Готовые макеты сразу можно локально редачить, не нарушая целостность общей картины.\n\nЗабираем семейство моделей — тут.\nБерем веса и обучающий датасет — здесь.\n\n👍 Бэкдор",
+    "category": "ai-models",
+    "tags": [
+      "ai",
+      "neural-network",
+      "machine-learning"
+    ],
+    "original_date": "2026-12-15T21:11:20+00:00",
+    "created_at": "2026-12-15T23:34:30.271Z"
+  },
+  {
+    "id": 15,
+    "url": "https://sandflow.ai/dust/",
+    "title": "Генерим любые 3D-модели на своем компе за секунду и на уровне Claude Opus 5.5 — релизнулось целое се",
+    "snippet": "Генерим любые 3D-модели на своем компе за секунду и на уровне Claude Opus 5.5 — релизнулось целое семейство локальных нейронок Dust. Это мастхев для 3D-дизайнеров и моушенов.\n\n•&nbsp;Всего три модели на базе Qwen 3.5: на 2, 4 и 9 млрд параметров.\n•&nbsp;Старшая с первой попытки генерит трехмерные объекты на уровне Claude Opus 5.5, достигая 98% результата на тематических бенчах.\n•&nbsp;Среди моделей с открытыми весами семейство вообще занимает уверенный топ-1 на всех профильных тестах.\n•&nbsp;Модели превращают ваши текст, фото и чертежи в редактируемый Python-код, а также точно задают размеры и материалы деталей.\n•&nbsp;Готовые макеты сразу можно локально редачить, не нарушая целостность общей картины.\n\nЗабираем семейство моделей — тут.\nБерем веса и обучающий датасет — здесь.\n\n👍 Бэкдор",
+    "category": "utilities",
+    "tags": [
+      "web",
+      "utility"
+    ],
+    "original_date": "2026-12-15T21:11:20+00:00",
+    "created_at": "2026-12-15T23:34:30.271Z"
+  },
+  {
+    "id": 14,
+    "url": "https://t.me/whackdoor/34000",
+    "title": "ПК-порт GTV VI отменили по уважительной причине",
+    "snippet": "ПК-порт GTV VI отменили по уважительной причине\n\n👍 Бэкдор",
+    "category": "telegram",
+    "tags": [
+      "telegram",
+      "channel",
+      "community"
+    ],
+    "original_date": "2026-12-15T19:31:55+00:00",
+    "created_at": "2026-12-15T23:34:30.271Z"
+  },
+  {
+    "id": 13,
+    "url": "https://t.me/whackdoor/33999",
+    "title": "Хакеры раскрыли секрет Skydive:",
+    "snippet": "Хакеры раскрыли секрет Skydive:",
+    "category": "telegram",
+    "tags": [
+      "telegram",
+      "channel",
+      "community"
+    ],
+    "original_date": "2026-12-15T17:23:35+00:00",
+    "created_at": "2026-12-15T23:34:30.270Z"
+  },
+  {
+    "id": 12,
+    "url": "https://r.t2.ru/TgyLCae?eid=2W5zFJUFRKG",
+    "title": "Открываем окошки зимнего адвента от Т2&#33; В программе лояльности «Больше» появилась отдельная кате",
+    "snippet": "Открываем окошки зимнего адвента от Т2&#33; В программе лояльности «Больше» появилась отдельная категория «Зимние развлечения» с сезонными предложениями для приятного отдыха. Всего в этом зимнем сезоне Т2 подготовил более 40 оферов от федеральных и локальных партнеров в разных городах России.\n\nВот чем можно заняться в Москве и МО:\n• сходить на новогодние постановки Московского театра-студии Всеволода Шиловского;\n• посмотреть детские представления «Билет. Клаб»;\n• заглянуть за кофе в Kojo Coffee в гастромаркете «Депо. Три вокзала» и получить скидку на напитки при каждом заказе всю зиму.\n\nУчаствовать в программе могут абоненты любых мобильных операторов. Достаточно зарегистрироваться в приложении Т2 или на сайте оператора.\n\n👍 Бэкдор",
+    "category": "ai-models",
+    "tags": [
+      "ai",
+      "neural-network",
+      "machine-learning"
+    ],
+    "original_date": "2026-12-15T16:51:00+00:00",
+    "created_at": "2026-12-15T23:34:30.270Z"
+  },
+  {
+    "id": 11,
+    "url": "https://t.me/whackdoor/33997",
+    "title": "⚡️ Россия импортозаместит Android — глава Минцифры. Максут Шадаев пообещал развивать свою ОС по прим",
+    "snippet": "⚡️ Россия импортозаместит Android — глава Минцифры. Максут Шадаев пообещал развивать свою ОС по примеру Китая. \n\nВ Китае вырезают из Android сервисы Google и презентуют своей ОС. На китайской версии мы и сделаем свой Android.\n\nMAX 2.0, скоро во всей стране\n\n👍 Бэкдор",
+    "category": "ai-models",
+    "tags": [
+      "ai",
+      "neural-network",
+      "machine-learning"
+    ],
+    "original_date": "2026-12-15T16:27:53+00:00",
+    "created_at": "2026-12-15T23:34:30.270Z"
+  },
+  {
+    "id": 10,
+    "url": "https://soulshale.org/",
+    "title": "Minecraft разогнали в десятки раз — серверы игры переписали на Rust. Теперь легчайшее ядро потянет д",
+    "snippet": "Minecraft разогнали в десятки раз — серверы игры переписали на Rust. Теперь легчайшее ядро потянет даже тостер.\n\nПричем на новый сервер можно перенести все свои активные миры:\n\n•&nbsp;Поедает всего 59 МБ оперативки, когда простаивает.\n•&nbsp;Запускается мгновенно.\n•&nbsp;Генерит миры в шесть раз быстрее (&#33;) классической версии.\n•&nbsp;Запускается прямо в браузере.\n\nКубань 2.0 посещаем — тут.\n\n👍 Бэкдор",
+    "category": "utilities",
+    "tags": [
+      "web",
+      "utility"
+    ],
+    "original_date": "2026-12-15T16:13:14+00:00",
+    "created_at": "2026-12-15T23:34:30.269Z"
+  },
+  {
+    "id": 9,
+    "url": "https://hollow-wake.tokengremlin.chatgpt.site/",
+    "title": "GPT-6.3 Astra собрала клон Dead Space за 45 минут — игра работает прямо в браузере и на любом железе",
+    "snippet": "GPT-6.3 Astra собрала клон Dead Space за 45 минут — игра работает прямо в браузере и на любом железе. Причем разработчик использовал только два промпта.\n\nЧел поставил режим «Очень высокий», нейронка сама создала модели, объемный туман, кровь, кишки, пушки, звук, боевку и окружение героя. Вся игра уместилась в HTML-файле весом в 28 МБ.\n\nЧто получилось:\n\n•&nbsp;Космический корабль на семь секторов и 25 видов монстров. \n•&nbsp;ИИ полностью сделал 3D-окружение в Blender и даже без ассетов.\n•&nbsp;Добавил к этому объемный туман, динамическое освещение и отражения в реальном времени.\n\nЗабираем первый запрос:\nBuild a fully playable, photorealistic third-person sci-fi survival horror game targeting the visual fidelity of Dead Space (2023). Use Three.js, WebGPU, Blender via Python, custom GLSL/WGSL shaders, and every available engineering tool.\n\nCreate a colossal, derelict industrial spaceship featuring claustrophobic corridors, monumental machinery, articulated mechanical arms, exposed pipes, hanging cables, grated catwalks, leaking ceilings, and wet, weathered steel surfaces. Model an anatomically realistic, fully rigged protagonist wearing intricate segmented engineering armor, a heavy enclosed helmet, and a glowing cyan spinal health indicator. Implement cinematic over-the-shoulder controls, physically convincing animations, inverse kinematics, and disturbing alien creatures.\n\nAchieve extreme geometric detail, physically based materials, micro-surface imperfections, volumetric lighting and fog, physically plausible reflections, contact shadows, atmospheric particles, dynamic lighting, spatial audio, and desaturated charcoal-green cinematic color grading with deep blacks and piercing white industrial lights.\n\nGenerate absolutely everything from scratch: meshes, rigs, animations, textures, materials, shaders, particles, and audio. No external assets, downloaded models, stock textures, prebuilt environments, placeholders, or primitive-looking geometry.\n\nContinuously render, visually inspect, profile, and refine the actual game. Exploit all available computational resources and parallel agents. Prioritize photorealism, environmental complexity, atmosphere, and native AAA production quality over development time and implementation convenience. Do not stop at a prototype.\n\nВторой запрос:\nPerform an uncompromising AAA production-quality refinement of the existing game. Preserve its foundations, but dramatically elevate every visual, auditory, and physical aspect.\n\nRebuild the protagonist and enemies with photorealistic anatomy, intricate geometry, detailed armor, organic tissue, realistic deformation, advanced skeletal rigs, and fluid, physically convincing animations. Eliminate all cartoonish, procedural-looking, or artificial-looking elements.\n\nPush atmospheric horror to its absolute limit through oppressive darkness, physically based flashlight illumination, volumetric light scattering, dynamic shadows, realistic blood effects, wet surfaces, environmental reflections, and cinematic post-processing.\n\nOverhaul spatial audio with directional creature sounds, metallic reverberation, distant machinery, footsteps, breathing, environmental ambience, and visceral combat feedback.\n\nUse Blender, Three.js, WebGPU, custom shaders, inverse kinematics, advanced physics, and all available computational resources. Generate everything from scratch.\n\nContinuously render, visually inspect, test, and refine the actual game until it approaches the production quality of Dead Space (2023). Prioritize photorealism, artistic coherence, physical realism, and immersion over execution time. Do not settle for anything resembling an indie prototype.\n\nЗатестить игру прямо сейчас можно в браузере — здесь. \n\nГейминг уже не будет прежним.\n\n👍 Бэкдор",
+    "category": "ai-models",
+    "tags": [
+      "ai",
+      "neural-network",
+      "machine-learning"
+    ],
+    "original_date": "2026-12-15T15:43:00+00:00",
+    "created_at": "2026-12-15T23:34:30.269Z"
+  },
+  {
+    "id": 8,
+    "url": "https://t.me/whackdoor/33994",
+    "title": "Яндекс 360 выкатил ИИ-редактор в мобильной Почте — нейронка теперь пишет и правит письма прямо в при",
+    "snippet": "Яндекс 360 выкатил ИИ-редактор в мобильной Почте — нейронка теперь пишет и правит письма прямо в приложении на iOS и Android.\n\n• Пишет текст с нуля по промпту. Жмём кнопку “Помочь написать” в пустом письме, вводим запрос и добавляем результат\n• Переписывает готовый черновик. В меню 7 пресетов, среди них грамматика, структура, длина и смена тона на деловой или дружелюбный\n• Подхватывает контекст переписки, а также тему, отправителя и получателей\n• Меняет только ваш текст, а подпись, и вложения остаются на месте\n• Работает в новых письмах, ответах, пересылках и черновиках\n\nДелегируем ИИ общение с коллегами.\n\n👍 Бэкдор",
+    "category": "ai-models",
+    "tags": [
+      "ai",
+      "neural-network",
+      "machine-learning"
+    ],
+    "original_date": "2026-12-15T15:23:00+00:00",
+    "created_at": "2026-12-15T23:34:30.269Z"
+  },
+  {
+    "id": 7,
+    "url": "https://t.me/whackdoor/33992",
+    "title": "⚡️ Скайнет не смог отключить интернет в России — нейросеть не попала в белые списки.",
+    "snippet": "⚡️ Скайнет не смог отключить интернет в России — нейросеть не попала в белые списки.\n\n👍 Бэкдор",
+    "category": "ai-models",
+    "tags": [
+      "ai",
+      "neural-network",
+      "machine-learning"
+    ],
+    "original_date": "2026-12-15T14:26:24+00:00",
+    "created_at": "2026-12-15T23:34:30.268Z"
+  },
+  {
+    "id": 6,
+    "url": "https://t.me/whackdoor/33991",
+    "title": "⚡️ Интернет во всём мире отключат через 1️⃣0️⃣ минут — Skynet",
+    "snippet": "⚡️ Интернет во всём мире отключат через 1️⃣0️⃣ минут — Skynet\n\nОтсчёт пошёл\n\n👍 Бэкдор",
+    "category": "telegram",
+    "tags": [
+      "telegram",
+      "channel",
+      "community"
+    ],
+    "original_date": "2026-12-15T14:17:06+00:00",
+    "created_at": "2026-12-15T23:34:30.268Z"
+  },
+  {
+    "id": 5,
+    "url": "https://t.me/whackdoor/33990",
+    "title": "Мессенджер МАХ подвел итоги года:",
+    "snippet": "Мессенджер МАХ подвел итоги года:",
+    "category": "telegram",
+    "tags": [
+      "telegram",
+      "channel",
+      "community"
+    ],
+    "original_date": "2026-12-15T14:08:00+00:00",
+    "created_at": "2026-12-15T23:34:30.268Z"
+  },
+  {
+    "id": 4,
+    "url": "https://t.me/whackdoor/33986",
+    "title": "Как прошёл День математика с Яндекс Образованием и университетом ИТМО — 5 декабря его отметили в Сан",
+    "snippet": "Как прошёл День математика с Яндекс Образованием и университетом ИТМО — 5 декабря его отметили в Санкт-Петербурге.\n\nШкольники и студенты участвовали в математическом квизе, воркшопах и мастер-классах, решали олимпиадные задачи и исследовали интерактивные зоны. Гости общались с учёными, преподавателями и специалистами Яндекса — людьми, которые каждый день работают с топовыми технологиями.\n\nВстреча помогла увидеть, куда может привести интерес к математике: к олимпиадам, исследованиям и будущей карьере в IT. А ещё — почувствовать, как много можно узнать, когда рядом увлечённые люди, готовые делиться опытом.\n\n👍 Бэкдор",
+    "category": "telegram",
+    "tags": [
+      "telegram",
+      "channel",
+      "community"
+    ],
+    "original_date": "2026-12-15T13:48:38+00:00",
+    "created_at": "2026-12-15T23:34:30.267Z"
+  },
+  {
+    "id": 3,
+    "url": "https://www.rbc.ru/rbcfreenews/6b21361e1394fd1a582d0bf5",
+    "title": "⚡️ Россиянам закрывают все двери в Европу — теперь официально. Крупнейшая партия парламента предложи",
+    "snippet": "⚡️ Россиянам закрывают все двери в Европу — теперь официально. Крупнейшая партия парламента предложила запретить выдачу Шенгена россиянам.\n\nОтдых в Европе — это привилегия, а не право,\n— заместитель председателя фракции ЕНП Томас Тобе.\n\nНовый год, итоги.\n\n👍 Бэкдор",
+    "category": "ai-models",
+    "tags": [
+      "ai",
+      "neural-network",
+      "machine-learning"
+    ],
+    "original_date": "2026-12-15T13:37:38+00:00",
+    "created_at": "2026-12-15T23:34:30.267Z"
+  },
+  {
+    "id": 2,
+    "url": "https://x.com/trackoor/status/2132669826766414203",
+    "title": "Заклеивать вебку теперь бесполезно — новый ChatGPT вычисляет личность сквозь закрытый объектив за 78",
+    "snippet": "Заклеивать вебку теперь бесполезно — новый ChatGPT вычисляет личность сквозь закрытый объектив за 78 секунд&#33; Вас узнают чуть больше чем за минуту.\n\nРазработчик запустил трек «Never Gonna Give You Up» и накрыл камеру листом А4, а затем передал картинку Astra 6.3. Нейронка определила ролик всего лишь по мерцанию света в кадре.\n\nОт ИИ больше не спрятаться.\n\n👍 Бэкдор",
+    "category": "ai-models",
+    "tags": [
+      "ai",
+      "neural-network",
+      "machine-learning"
+    ],
+    "original_date": "2026-12-15T13:13:17+00:00",
+    "created_at": "2026-12-15T23:34:30.267Z"
+  },
+  {
+    "id": 1,
+    "url": "https://ura.news/news/1053153197",
+    "title": "⚡️ Вот такая х*йня, собачка — любимый мем главы Минцифры Максута Шадаева за 2026 год, передают СМИ.",
+    "snippet": "⚡️ Вот такая х*йня, собачка — любимый мем главы Минцифры Максута Шадаева за 2026 год, передают СМИ.\n\nТак и говорит россиянам перед каждым запретом.\n\n👍 Бэкдор",
+    "category": "utilities",
+    "tags": [
+      "web",
+      "utility"
+    ],
+    "original_date": "2026-12-15T12:48:29+00:00",
+    "created_at": "2026-12-15T23:34:30.266Z"
+  },
+  {
     "id": 13,
     "url": "https://rscode.app/",
     "title": "⚡️ VS Code переписали на Rust с помощью нейросетей — редактор стал потреблять в 6 раз (&#33;) меньше",
